@@ -1,0 +1,241 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2026-12-31",
+  "source": "https://sarkariresulthindi.pages.dev/",
+  "portals": [
+    {
+      "id": "ssc",
+      "name": "Staff Selection Commission (SSC)",
+      "name_hi": "कर्मचारी चयन आयोग (SSC)",
+      "category": "exams",
+      "scope": "central",
+      "url": "https://ssc.gov.in/",
+      "description": "CGL, CHSL, GD, MTS, JE notifications, OTR, admit cards, answer keys, and results."
+    },
+    {
+      "id": "upsc",
+      "name": "Union Public Service Commission (UPSC)",
+      "name_hi": "संघ लोक सेवा आयोग (UPSC)",
+      "category": "exams",
+      "scope": "central",
+      "url": "https://upsc.gov.in/",
+      "description": "Civil Services (IAS), NDA, CDS, CAPF, ESE results, cut-offs, and e-admit cards."
+    },
+    {
+      "id": "upsc-online",
+      "name": "UPSC Online Application Portal",
+      "name_hi": "UPSC ऑनलाइन आवेदन पोर्टल",
+      "category": "jobs",
+      "scope": "central",
+      "url": "https://upsconline.nic.in/",
+      "description": "One Time Registration (OTR) and online exam applications for UPSC."
+    },
+    {
+      "id": "rrb-apply",
+      "name": "Railway RRB Centralized Apply Portal",
+      "name_hi": "रेलवे RRB आवेदन पोर्टल",
+      "category": "jobs",
+      "scope": "central",
+      "url": "https://www.rrbapply.gov.in/",
+      "description": "Centralized online recruitment portal for Indian Railways RRB exams."
+    },
+    {
+      "id": "indian-railways",
+      "name": "Indian Railways (RRB Official)",
+      "name_hi": "भारतीय रेलवे आधिकारिक पोर्टल",
+      "category": "exams",
+      "scope": "central",
+      "url": "https://indianrailways.gov.in/",
+      "description": "Regional Railway Recruitment Board links, notices, and exam updates."
+    },
+    {
+      "id": "upsssc",
+      "name": "UPSSSC (Uttar Pradesh)",
+      "name_hi": "उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग",
+      "category": "exams",
+      "scope": "state-up",
+      "url": "https://upsssc.gov.in/",
+      "description": "UPSSSC PET and Group B/C state recruitment notifications and results."
+    },
+    {
+      "id": "up-police",
+      "name": "UP Police Recruitment Board (UPPRPB)",
+      "name_hi": "UP पुलिस भर्ती एवं प्रोन्नति बोर्ड",
+      "category": "exams",
+      "scope": "state-up",
+      "url": "https://uppbpb.gov.in/",
+      "description": "Constable, SI, and police recruitment notices, answer keys, and results."
+    },
+    {
+      "id": "ibps",
+      "name": "Institute of Banking Personnel Selection (IBPS)",
+      "name_hi": "IBPS बैंकिंग परीक्षा पोर्टल",
+      "category": "exams",
+      "scope": "central",
+      "url": "https://www.ibps.in/",
+      "description": "PO, Clerk, SO, and RRB banking recruitment results and call letters."
+    },
+    {
+      "id": "sbi-careers",
+      "name": "State Bank of India Careers",
+      "name_hi": "SBI करियर एवं भर्ती पोर्टल",
+      "category": "jobs",
+      "scope": "central",
+      "url": "https://sbi.co.in/web/careers",
+      "description": "Official SBI PO, Clerk, and Specialist Officer job openings and results."
+    },
+    {
+      "id": "nta",
+      "name": "National Testing Agency (NTA)",
+      "name_hi": "राष्ट्रीय परीक्षा एजेंसी (NTA)",
+      "category": "admissions",
+      "scope": "central",
+      "url": "https://nta.ac.in/",
+      "description": "Official notices, answer keys, and exam updates for national entrance tests."
+    },
+    {
+      "id": "cuet-ug",
+      "name": "CUET UG Portal (NTA)",
+      "name_hi": "CUET UG प्रवेश पोर्टल",
+      "category": "admissions",
+      "scope": "central",
+      "url": "https://cuet.nta.nic.in/",
+      "description": "Common University Entrance Test UG applications, admit cards, and scores."
+    },
+    {
+      "id": "neet-ug",
+      "name": "NEET UG Portal (NTA)",
+      "name_hi": "NEET UG मेडिकल प्रवेश पोर्टल",
+      "category": "admissions",
+      "scope": "central",
+      "url": "https://neet.nta.nic.in/",
+      "description": "Medical entrance exam applications, city slips, answer keys, and results."
+    },
+    {
+      "id": "jee-main",
+      "name": "JEE Main Portal (NTA)",
+      "name_hi": "JEE Main इंजीनियरिंग प्रवेश पोर्टल",
+      "category": "admissions",
+      "scope": "central",
+      "url": "https://jeemain.nta.nic.in/",
+      "description": "Engineering entrance applications, admit cards, and scorecard downloads."
+    },
+    {
+      "id": "pfms",
+      "name": "PFMS (Know Your Payment & DBT Tracker)",
+      "name_hi": "PFMS पेमेंट व DBT ट्रैकर",
+      "category": "dbt",
+      "scope": "central",
+      "url": "https://pfms.nic.in/",
+      "description": "Track government DBT payments, UTR numbers, and beneficiary validation."
+    },
+    {
+      "id": "myaadhaar",
+      "name": "MyAadhaar (UIDAI Bank Seeding Status)",
+      "name_hi": "MyAadhaar बैंक सीडिंग स्टेटस",
+      "category": "dbt",
+      "scope": "central",
+      "url": "https://myaadhaar.uidai.gov.in/",
+      "description": "Check which bank account is actively seeded with Aadhaar for DBT transfers."
+    },
+    {
+      "id": "npci-base",
+      "name": "NPCI (Bharat Aadhaar Seeding Enabler)",
+      "name_hi": "NPCI BASE आधार मैपर पोर्टल",
+      "category": "dbt",
+      "scope": "central",
+      "url": "https://www.npci.org.in/",
+      "description": "Verify active NPCI Aadhaar-bank mapper status via Consumer -> BASE."
+    },
+    {
+      "id": "dbt-bharat",
+      "name": "DBT Bharat Portal",
+      "name_hi": "DBT भारत केंद्रीय पोर्टल",
+      "category": "dbt",
+      "scope": "central",
+      "url": "https://dbtbharat.gov.in/",
+      "description": "Central directory of Direct Benefit Transfer schemes and state DBT portals."
+    },
+    {
+      "id": "cm-kamal-up",
+      "name": "CM KAMAL Yojana (Uttar Pradesh)",
+      "name_hi": "मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना",
+      "category": "yojana",
+      "scope": "state-up",
+      "url": "https://cmkamal.up.gov.in/",
+      "description": "UP women entrepreneurship grant and collateral-free business loan portal."
+    },
+    {
+      "id": "ayushman-pmjay",
+      "name": "Ayushman Bharat PM-JAY Beneficiary Portal",
+      "name_hi": "आयुष्मान कार्ड (PM-JAY) पोर्टल",
+      "category": "yojana",
+      "scope": "central",
+      "url": "https://beneficiary.nha.gov.in/",
+      "description": "Check PM-JAY eligibility, complete Aadhaar e-KYC, and download card PDF."
+    },
+    {
+      "id": "pm-kisan",
+      "name": "PM-KISAN Samman Nidhi",
+      "name_hi": "PM-KISAN सम्मान निधि",
+      "category": "yojana",
+      "scope": "central",
+      "url": "https://pmkisan.gov.in/",
+      "description": "Farmer beneficiary status, e-KYC, and registration portal."
+    },
+    {
+      "id": "myscheme",
+      "name": "myScheme (Govt Scheme Finder)",
+      "name_hi": "myScheme योजना खोज पोर्टल",
+      "category": "yojana",
+      "scope": "central",
+      "url": "https://www.myscheme.gov.in/",
+      "description": "Search eligible central and state government welfare schemes."
+    },
+    {
+      "id": "nsp",
+      "name": "National Scholarship Portal (NSP)",
+      "name_hi": "राष्ट्रीय छात्रवृत्ति पोर्टल (NSP)",
+      "category": "yojana",
+      "scope": "central",
+      "url": "https://scholarships.gov.in/",
+      "description": "Unified OTR registration and applications for government scholarships."
+    },
+    {
+      "id": "digilocker",
+      "name": "DigiLocker",
+      "name_hi": "डिजिलॉकर डिजिटल दस्तावेज़",
+      "category": "documents",
+      "scope": "central",
+      "url": "https://www.digilocker.gov.in/",
+      "description": "Legally valid digital marksheets, Aadhaar, PAN, DL, and RC wallet."
+    },
+    {
+      "id": "incometax",
+      "name": "Income Tax e-Filing (PAN-Aadhaar Link)",
+      "name_hi": "इनकम टैक्स ई-फाइलिंग पोर्टल",
+      "category": "documents",
+      "scope": "central",
+      "url": "https://www.incometax.gov.in/",
+      "description": "Check PAN-Aadhaar link status and official tax services."
+    },
+    {
+      "id": "ncs",
+      "name": "National Career Service (NCS)",
+      "name_hi": "राष्ट्रीय करियर सेवा पोर्टल",
+      "category": "jobs",
+      "scope": "central",
+      "url": "https://www.ncs.gov.in/",
+      "description": "Free jobseeker registration, job fairs, and career counseling."
+    },
+    {
+      "id": "employment-news",
+      "name": "Employment News",
+      "name_hi": "रोज़गार समाचार",
+      "category": "jobs",
+      "scope": "central",
+      "url": "https://employmentnews.gov.in/",
+      "description": "Official weekly government recruitment publication."
+    }
+  ]
+}
